@@ -40,7 +40,6 @@ Fundamentos e práticas para validação de APIs REST.
 ### Conteúdos
 
 * [API Testing](https://github.com/antoniogmartins/Services/blob/main/Wiki/apitesting.md)
-* [Postman](https://github.com/antoniogmartins/Services/blob/main/Wiki/postman.md)
 
 ### Principais conceitos
 
