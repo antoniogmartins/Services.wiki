@@ -74,7 +74,7 @@ Projeto focado em automação de APIs envolvendo:
 * CRUD
 * Reutilização de código
 
-👉 [Projeto 02 — Overview]((https://github.com/antoniogmartins/Services/blob/main/RestAssured/projeto02/restassured02/Projeto-02-Overview.md))
+👉 [Projeto 02 — Overview](https://github.com/antoniogmartins/Services/blob/main/RestAssured/projeto02/restassured02/Projeto-02-Overview.md)
 
 ---
 
