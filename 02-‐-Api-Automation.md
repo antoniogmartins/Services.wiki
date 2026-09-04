@@ -344,7 +344,7 @@ Os detalhes de implementação de cada projeto estão disponíveis em seus respe
 
 ### Projeto 01
 
-[📂 Documentação do Projeto 01](https://github.com/antoniogmartins/Services/blob/main/Wiki/restassured_projeto01.md))
+[📂 Documentação do Projeto 01](https://github.com/antoniogmartins/Services/blob/main/Wiki/restassured_projeto01.md)
 
 ### Projeto 02
 
