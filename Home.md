@@ -1,90 +1,121 @@
-# RestAssured01 — Automação de Testes de API
+# 🚀 RestAssured API Automation
 
-Bem-vindo à documentação técnica do projeto **RestAssured01**.
+Bem-vindo à documentação do laboratório de **API Automation Testing** desenvolvido com Java e REST Assured.
 
-Este projeto foi desenvolvido com o objetivo de construir uma solução de **automação de testes de APIs REST utilizando Java + REST Assured + JUnit 5**, aplicando conceitos de arquitetura, reutilização de código, Data Driven Testing, DTOs, validações e preparação para execução em CI/CD.
+Este repositório reúne diferentes projetos práticos voltados para **Quality Assurance, API Testing, Automation Engineering e Quality Engineering**.
 
-## Objetivos
+## 🎯 Objetivo
 
-* Automatizar testes de APIs REST;
-* Aplicar Java na construção de uma solução de testes;
-* Utilizar REST Assured para comunicação com APIs;
-* Utilizar JUnit 5 para execução dos testes;
-* Implementar testes parametrizados;
-* Utilizar arquivos CSV como fonte de dados;
-* Aplicar Request DTOs e Response DTOs;
-* Centralizar configurações HTTP;
-* Separar responsabilidades entre testes, clients, DTOs e utilitários;
-* Criar uma estrutura preparada para evolução;
-* Integrar os testes ao processo de CI/CD;
-* Complementar os testes funcionais com testes de performance utilizando K6;
-* Gerar informações para acompanhamento dos resultados e dashboards.
+O objetivo deste laboratório é demonstrar a evolução de uma solução de automação de APIs, partindo de testes funcionais básicos e evoluindo para conceitos de engenharia de automação.
 
-## API utilizada
+Principais conceitos abordados:
 
-O projeto utiliza a API pública **JSONPlaceholder** como ambiente de estudo e automação.
+* API Testing
+* REST
+* HTTP Methods
+* HTTP Status Codes
+* Request / Response
+* JSON
+* JSONPath
+* REST Assured
+* Java
+* JUnit
+* Maven
+* DTO
+* Data Driven Testing
+* Parameterized Tests
+* Authentication
+* Token
+* Dynamic Test Data
+* API Validation
+* CI/CD
+* Performance Testing
+* Quality Engineering
 
-Os cenários implementados contemplam operações sobre recursos `/posts` e seus comentários.
+---
 
-## Escopo atual
+## 📚 Projetos
 
-O projeto possui automação para:
+### 🧪 Projeto 01 — API Automation Framework
 
-* Criar recurso — POST;
-* Buscar recurso — GET;
-* Atualizar recurso — PUT;
-* Deletar recurso — DELETE;
-* Filtrar recursos — GET + Query Parameter;
-* Listar todos os recursos — GET;
-* Consultar comentários relacionados — GET + Path Parameter.
+Framework estruturado para automação de APIs utilizando:
 
-## Arquitetura
+* Java 17
+* REST Assured
+* JUnit
+* Maven
+* DTOs
+* Client Layer
+* Centralized Configuration
+* Data Driven Testing
+* CSV
+* Parameterized Tests
+* Response Validation
+* CI/CD
+* K6 / Performance Testing
 
-A solução utiliza uma separação entre:
+👉 [Projeto 01 — Overview](Projeto-01-Overview)
+
+---
+
+### 🔐 Projeto 02 — API Testing with Authentication
+
+Projeto focado em automação de APIs envolvendo:
+
+* Usuários
+* Produtos
+* Login
+* Autenticação
+* Token
+* JSONPath
+* JavaFaker
+* Massa de dados dinâmica
+* Massa de dados estática
+* CRUD
+* Reutilização de código
+
+👉 [Projeto 02 — Overview](Projeto-02-Overview)
+
+---
+
+## 🏗️ Evolução da solução
 
 ```text
-Tests
-   ↓
-Clients
-   ↓
-RequestConfig
-   ↓
-API
-
-Tests
-   ↓
-DTOs
-   ↓
-Validações
-   ↓
-Assertions
+API Testing
+     ↓
+REST Assured
+     ↓
+Reusable Components
+     ↓
+DTO
+     ↓
+Data Driven Testing
+     ↓
+Authentication
+     ↓
+CI/CD
+     ↓
+Performance Testing
+     ↓
+Contract Testing
+     ↓
+Observability
+     ↓
+Quality Engineering
 ```
 
-Os dados de teste são mantidos separadamente em arquivos CSV.
+---
 
-## Principais conceitos aplicados
+## 🔗 Repository
 
-* REST Assured;
-* Java;
-* JUnit 5;
-* Maven;
-* HTTP;
-* REST;
-* JSON;
-* DTO;
-* JsonPath;
-* Data Driven Testing;
-* Parameterized Tests;
-* Stream API;
-* Lambda Expressions;
-* Encapsulamento;
-* Separação de responsabilidades;
-* Reutilização de código;
-* CI/CD;
-* K6;
-* Dashboards.
+[[Services — RestAssured](https://github.com/antoniogmartins/Services/tree/main/RestAssured)](https://github.com/antoniogmartins/Services/tree/main/RestAssured)
 
-## Status
+## 👨‍💻 Author
 
-Projeto em evolução contínua, utilizado como laboratório prático para desenvolvimento de competências em **QA Automation / API Automation / SDET**.
+**Antonio G. Martins**
 
+QA Automation / Quality Assurance
+
+---
+
+[⬅️ Voltar ao início](Home)
