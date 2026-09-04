@@ -54,7 +54,7 @@ Framework estruturado para automação de APIs utilizando:
 * CI/CD
 * K6 / Performance Testing
 
-👉 [Projeto 01 — Overview](Projeto-01-Overview)
+👉 [Projeto 01 — Overview](https://github.com/antoniogmartins/Services/blob/main/RestAssured/projeto01/restassured01/Projeto-01-Overview.md)
 
 ---
 
